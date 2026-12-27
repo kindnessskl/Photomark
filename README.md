@@ -1,4 +1,4 @@
-# 轻改图（Photomark）for macOS
+# 全能图片编辑器（Photomark）for macOS
 
 > **纯本地、无广告、免登录的随手改图工具。**  
 > 本仓库为闭源免费软件的官方发布主页，用于提供已签名公证的 macOS 安装包下载（[Releases](https://github.com/kindnessskl/Photomark/releases)）与问题反馈（[Issues](https://github.com/kindnessskl/Photomark/issues)）。
@@ -8,7 +8,7 @@
 ## 下载与安装
 
 1. 前往 [**Releases 页面**](https://github.com/kindnessskl/Photomark/releases/latest) 下载最新的 `Photomark-v*.dmg`。
-2. 双击打开 `.dmg`，将 **轻改图（Photomark）** 拖入 `Applications`（应用程序）文件夹即可使用。
+2. 双击打开 `.dmg`，将 **全能图片编辑器（Photomark）** 拖入 `Applications`（应用程序）文件夹即可使用。
 3. 安装包已通过 **Apple Developer ID 签名与官方公证（Notarization）**，支持 **Apple Silicon（M 系列）与 Intel（Universal）**，最低系统要求 **macOS 14.0 Sonoma**。
 
 ---
